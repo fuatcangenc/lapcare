@@ -1,0 +1,446 @@
+{
+  "header": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Charging Port and Power Problems",
+          "href": "/services/sarj-soketi-ve-guc-sorunlari/"
+        },
+        {
+          "label": "Disk and SSD Upgrade",
+          "href": "/services/disk-ve-ssd-yukseltme/"
+        },
+        {
+          "label": "Overheating and Fan Cleaning",
+          "href": "/services/asiri-isinma-ve-fan-temizligi/"
+        },
+        {
+          "label": "Liquid Damage Repair",
+          "href": "/services/sivi-temasi-onarimi/"
+        },
+        {
+          "label": "Keyboard and Touchpad",
+          "href": "/services/klavye-ve-touchpad/"
+        },
+        {
+          "label": "Data Recovery",
+          "href": "/services/veri-kurtarma/"
+        },
+        {
+          "label": "Battery and Charging",
+          "href": "/services/batarya-ve-sarj/"
+        },
+        {
+          "label": "Laptop Repair",
+          "href": "/services/laptop-tamiri/"
+        },
+        {
+          "label": "Screen Repair",
+          "href": "/services/ekran-onarimi/"
+        },
+        {
+          "label": "Motherboard Repair",
+          "href": "/services/anakart-onarimi/"
+        },
+        {
+          "label": "Hinge and Case Repair",
+          "href": "/services/mentese-ve-kasa-onarimi/"
+        }
+      ]
+    },
+    {
+      "label": "Repairs & Installations",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Charging Port and Power Problems",
+          "href": "/services/sarj-soketi-ve-guc-sorunlari/",
+          "children": [
+            {
+              "label": "Charging port replacement",
+              "href": "/services/sarj-soketi-ve-guc-sorunlari/#charging-port-replacement"
+            },
+            {
+              "label": "Power jack repair",
+              "href": "/services/sarj-soketi-ve-guc-sorunlari/#power-jack-repair"
+            },
+            {
+              "label": "Adapter test",
+              "href": "/services/sarj-soketi-ve-guc-sorunlari/#adapter-test"
+            },
+            {
+              "label": "Laptop won't turn on",
+              "href": "/services/sarj-soketi-ve-guc-sorunlari/#laptop-won-t-turn-on"
+            },
+            {
+              "label": "Charging board repair",
+              "href": "/services/sarj-soketi-ve-guc-sorunlari/#charging-board-repair"
+            },
+            {
+              "label": "Power IC repair",
+              "href": "/services/sarj-soketi-ve-guc-sorunlari/#power-ic-repair"
+            }
+          ]
+        },
+        {
+          "label": "Disk and SSD Upgrade",
+          "href": "/services/disk-ve-ssd-yukseltme/",
+          "children": [
+            {
+              "label": "SSD upgrade",
+              "href": "/services/disk-ve-ssd-yukseltme/#ssd-upgrade"
+            },
+            {
+              "label": "Disk replacement",
+              "href": "/services/disk-ve-ssd-yukseltme/#disk-replacement"
+            },
+            {
+              "label": "Storage expansion",
+              "href": "/services/disk-ve-ssd-yukseltme/#storage-expansion"
+            },
+            {
+              "label": "Disk health test",
+              "href": "/services/disk-ve-ssd-yukseltme/#disk-health-test"
+            },
+            {
+              "label": "System setup",
+              "href": "/services/disk-ve-ssd-yukseltme/#system-setup"
+            },
+            {
+              "label": "Data transfer",
+              "href": "/services/disk-ve-ssd-yukseltme/#data-transfer"
+            }
+          ]
+        },
+        {
+          "label": "Overheating and Fan Cleaning",
+          "href": "/services/asiri-isinma-ve-fan-temizligi/",
+          "children": [
+            {
+              "label": "Fan cleaning",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#fan-cleaning"
+            },
+            {
+              "label": "Thermal paste renewal",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#thermal-paste-renewal"
+            },
+            {
+              "label": "Dust removal",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#dust-removal"
+            },
+            {
+              "label": "Temperature test",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#temperature-test"
+            },
+            {
+              "label": "Heat pipe repair",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#heat-pipe-repair"
+            },
+            {
+              "label": "Shutdown issue",
+              "href": "/services/asiri-isinma-ve-fan-temizligi/#shutdown-issue"
+            }
+          ]
+        },
+        {
+          "label": "Liquid Damage Repair",
+          "href": "/services/sivi-temasi-onarimi/",
+          "children": [
+            {
+              "label": "Liquid cleaning",
+              "href": "/services/sivi-temasi-onarimi/#liquid-cleaning"
+            },
+            {
+              "label": "Corrosion removal",
+              "href": "/services/sivi-temasi-onarimi/#corrosion-removal"
+            },
+            {
+              "label": "Keyboard liquid repair",
+              "href": "/services/sivi-temasi-onarimi/#keyboard-liquid-repair"
+            },
+            {
+              "label": "Motherboard liquid repair",
+              "href": "/services/sivi-temasi-onarimi/#motherboard-liquid-repair"
+            },
+            {
+              "label": "Data recovery",
+              "href": "/services/sivi-temasi-onarimi/#data-recovery"
+            },
+            {
+              "label": "Charging board repair",
+              "href": "/services/sivi-temasi-onarimi/#charging-board-repair"
+            }
+          ]
+        },
+        {
+          "label": "Keyboard and Touchpad",
+          "href": "/services/klavye-ve-touchpad/",
+          "children": [
+            {
+              "label": "Keyboard replacement",
+              "href": "/services/klavye-ve-touchpad/#keyboard-replacement"
+            },
+            {
+              "label": "Single key repair",
+              "href": "/services/klavye-ve-touchpad/#single-key-repair"
+            },
+            {
+              "label": "Missing key repair",
+              "href": "/services/klavye-ve-touchpad/#missing-key-repair"
+            },
+            {
+              "label": "Liquid-damaged keyboard",
+              "href": "/services/klavye-ve-touchpad/#liquid-damaged-keyboard"
+            },
+            {
+              "label": "Backlight repair",
+              "href": "/services/klavye-ve-touchpad/#backlight-repair"
+            },
+            {
+              "label": "Touchpad repair",
+              "href": "/services/klavye-ve-touchpad/#touchpad-repair"
+            }
+          ]
+        },
+        {
+          "label": "Data Recovery",
+          "href": "/services/veri-kurtarma/",
+          "children": [
+            {
+              "label": "Deleted file recovery",
+              "href": "/services/veri-kurtarma/#deleted-file-recovery"
+            },
+            {
+              "label": "Corrupt disk data",
+              "href": "/services/veri-kurtarma/#corrupt-disk-data"
+            },
+            {
+              "label": "Backup disk setup",
+              "href": "/services/veri-kurtarma/#backup-disk-setup"
+            },
+            {
+              "label": "File transfer",
+              "href": "/services/veri-kurtarma/#file-transfer"
+            },
+            {
+              "label": "Recovery report",
+              "href": "/services/veri-kurtarma/#recovery-report"
+            },
+            {
+              "label": "Privacy measure",
+              "href": "/services/veri-kurtarma/#privacy-measure"
+            }
+          ]
+        },
+        {
+          "label": "Battery and Charging",
+          "href": "/services/batarya-ve-sarj/",
+          "children": [
+            {
+              "label": "Battery replacement",
+              "href": "/services/batarya-ve-sarj/#battery-replacement"
+            },
+            {
+              "label": "Swollen battery check",
+              "href": "/services/batarya-ve-sarj/#swollen-battery-check"
+            },
+            {
+              "label": "Charger adapter test",
+              "href": "/services/batarya-ve-sarj/#charger-adapter-test"
+            },
+            {
+              "label": "Fast-draining battery",
+              "href": "/services/batarya-ve-sarj/#fast-draining-battery"
+            },
+            {
+              "label": "Charge cycle test",
+              "href": "/services/batarya-ve-sarj/#charge-cycle-test"
+            },
+            {
+              "label": "Battery health report",
+              "href": "/services/batarya-ve-sarj/#battery-health-report"
+            }
+          ]
+        },
+        {
+          "label": "Laptop Repair",
+          "href": "/services/laptop-tamiri/",
+          "children": [
+            {
+              "label": "Diagnostic Check",
+              "href": "/services/laptop-tamiri/#diagnostic-check"
+            },
+            {
+              "label": "Motherboard Repair",
+              "href": "/services/laptop-tamiri/#motherboard-repair"
+            },
+            {
+              "label": "Charging Port Fix",
+              "href": "/services/laptop-tamiri/#charging-port-fix"
+            },
+            {
+              "label": "Liquid Damage Repair",
+              "href": "/services/laptop-tamiri/#liquid-damage-repair"
+            },
+            {
+              "label": "Overheating Repair",
+              "href": "/services/laptop-tamiri/#overheating-repair"
+            },
+            {
+              "label": "Fan Cleaning",
+              "href": "/services/laptop-tamiri/#fan-cleaning"
+            },
+            {
+              "label": "Hinge Repair",
+              "href": "/services/laptop-tamiri/#hinge-repair"
+            },
+            {
+              "label": "Full Rebuild",
+              "href": "/services/laptop-tamiri/#full-rebuild"
+            }
+          ]
+        },
+        {
+          "label": "Screen Repair",
+          "href": "/services/ekran-onarimi/",
+          "children": [
+            {
+              "label": "Screen replacement",
+              "href": "/services/ekran-onarimi/#screen-replacement"
+            },
+            {
+              "label": "Cracked panel repair",
+              "href": "/services/ekran-onarimi/#cracked-panel-repair"
+            },
+            {
+              "label": "Black screen repair",
+              "href": "/services/ekran-onarimi/#black-screen-repair"
+            },
+            {
+              "label": "Screen cable replacement",
+              "href": "/services/ekran-onarimi/#screen-cable-replacement"
+            },
+            {
+              "label": "Light bleed repair",
+              "href": "/services/ekran-onarimi/#light-bleed-repair"
+            },
+            {
+              "label": "Bezel repair",
+              "href": "/services/ekran-onarimi/#bezel-repair"
+            }
+          ]
+        },
+        {
+          "label": "Motherboard Repair",
+          "href": "/services/anakart-onarimi/",
+          "children": [
+            {
+              "label": "Motherboard repair",
+              "href": "/services/anakart-onarimi/#motherboard-repair"
+            },
+            {
+              "label": "Fault diagnosis",
+              "href": "/services/anakart-onarimi/#fault-diagnosis"
+            },
+            {
+              "label": "Short circuit repair",
+              "href": "/services/anakart-onarimi/#short-circuit-repair"
+            },
+            {
+              "label": "Soldering repair",
+              "href": "/services/anakart-onarimi/#soldering-repair"
+            },
+            {
+              "label": "Chip repair",
+              "href": "/services/anakart-onarimi/#chip-repair"
+            },
+            {
+              "label": "Power IC replacement",
+              "href": "/services/anakart-onarimi/#power-ic-replacement"
+            }
+          ]
+        },
+        {
+          "label": "Hinge and Case Repair",
+          "href": "/services/mentese-ve-kasa-onarimi/",
+          "children": [
+            {
+              "label": "Hinge replacement",
+              "href": "/services/mentese-ve-kasa-onarimi/#hinge-replacement"
+            },
+            {
+              "label": "Case crack repair",
+              "href": "/services/mentese-ve-kasa-onarimi/#case-crack-repair"
+            },
+            {
+              "label": "Screen bezel repair",
+              "href": "/services/mentese-ve-kasa-onarimi/#screen-bezel-repair"
+            },
+            {
+              "label": "Screw thread repair",
+              "href": "/services/mentese-ve-kasa-onarimi/#screw-thread-repair"
+            },
+            {
+              "label": "Lid repair",
+              "href": "/services/mentese-ve-kasa-onarimi/#lid-repair"
+            },
+            {
+              "label": "Bottom cover replacement",
+              "href": "/services/mentese-ve-kasa-onarimi/#bottom-cover-replacement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "About us",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Contact Us",
+          "href": "/contact/"
+        },
+        {
+          "label": "About Us",
+          "href": "/about/"
+        },
+        {
+          "label": "News & Updates",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "All Trades",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/"
+    },
+    {
+      "label": "Our Services",
+      "href": "/services/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "News",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/"
+    }
+  ]
+}

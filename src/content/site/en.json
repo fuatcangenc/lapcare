@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "LapCare | Laptop Repair in Basaksehir, Istanbul",
+    "description": "LapCare fixes laptops fast — screens, batteries, keyboards and more. Based in Basaksehir, Istanbul. Tell us what's wrong with your laptop.",
+    "locale": "en_GB"
+  },
+  "topbar": {
+    "notice": "Laptop repairs",
+    "hours": "Basaksehir, Istanbul"
+  },
+  "nav": {
+    "emergency": "Screen Repair",
+    "repairs": "Battery Replacement",
+    "renovations": "Keyboard Repair",
+    "landlords": "Charging Ports",
+    "commercial": "More Repairs",
+    "about": "About us",
+    "allTrades": "All Repairs",
+    "openMenu": "Open menu",
+    "primary": "Primary"
+  },
+  "promo": {
+    "strong": "Laptop repair in Basaksehir.",
+    "text": "Screens, batteries, keyboards and more — LapCare fixes laptops fast."
+  },
+  "actions": {
+    "call": "Call us",
+    "booking": "Request a repair",
+    "viewServices": "View all repairs",
+    "readArticle": "Read Article",
+    "viewAllArticles": "View all articles",
+    "subscribe": "Subscribe",
+    "contact": "Contact us",
+    "backHome": "Back to the home page",
+    "sendRequest": "Send request",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "LapCare.\nLaptop repair in Basaksehir.",
+    "text": "Screens, batteries, keyboards and more. We fix laptops fast.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "I need help with",
+    "formValue": "a laptop repair",
+    "formCta": "Request a repair",
+    "features": [
+      {
+        "label": "Screen Repair"
+      },
+      {
+        "label": "Battery Replacement"
+      },
+      {
+        "label": "Keyboard Repair"
+      },
+      {
+        "label": "Charging Fixes"
+      }
+    ]
+  },
+  "services": {
+    "label": "OUR REPAIRS",
+    "title": "Laptop repairs we handle",
+    "intro": "Screens, batteries, keyboards and more — tell us what's wrong with your laptop.",
+    "explore": "Explore",
+    "empty": "Can't see the fault you're looking for?",
+    "emptyCta": "View all repairs",
+    "badge": "Repair",
+    "whatWeDo": "What we do",
+    "whatToExpect": "What to expect",
+    "bookTitle": "Book a repair",
+    "bookText": "Tell us what's wrong with your laptop and we'll confirm the next step."
+  },
+  "emergency": {
+    "title": "Laptop playing up?\nBring it to LapCare",
+    "text": "We fix laptops fast. Call now to",
+    "textStrong": "book a repair.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "LapCare laptop repair in Basaksehir"
+  },
+  "testimonials": {
+    "label": "REVIEWS",
+    "title": "What our customers say...",
+    "intro": "Real people, real reviews. We're proud to be",
+    "introStrong": "rated Excellent",
+    "introAfter": "by our customers on Trustpilot.",
+    "items": []
+  },
+  "stats": {
+    "title": "How we work",
+    "items": [
+      {
+        "value": "4 parts",
+        "text": "Screens, batteries, keyboards and charging ports — plus more.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "1 laptop",
+        "text": "Tell us what's wrong with your laptop and we'll take a look.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "7 days",
+        "text": "Use our contact form any day of the week.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Screens",
+        "note": "Repaired"
+      },
+      {
+        "name": "Batteries",
+        "note": "Replaced"
+      },
+      {
+        "name": "Keyboards",
+        "note": "Repaired"
+      },
+      {
+        "name": "Charging",
+        "note": "Checked"
+      },
+      {
+        "name": "Software",
+        "note": "Checked"
+      },
+      {
+        "name": "More",
+        "note": "Ask us"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Based in\nBasaksehir",
+    "title": "Areas we serve",
+    "text": "Ready to get started? Find us in Basaksehir or",
+    "linkLabel": "view all locations",
+    "linkHref": "/locations/",
+    "placeholder": "Enter your district",
+    "cta": "Search",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "LapCare laptop repair and Basaksehir",
+    "badge": "Service area",
+    "intro": "We serve Basaksehir, Istanbul. Pick your area for local details and the laptop repairs we do most there.",
+    "areas": "Service areas",
+    "servicesIn": "Services we offer in {place}",
+    "whereWeOffer": "Where we offer {service}",
+    "faq": "Frequently asked questions",
+    "directions": "Directions & local details",
+    "all": "View all areas",
+    "postcode": "Enter your district",
+    "search": "Search",
+    "bandTitle": "Serving Basaksehir, Istanbul"
+  },
+  "why": {
+    "eyebrow": "WHY CHOOSE LAPCARE",
+    "title": "We're here for your laptop",
+    "items": [
+      {
+        "title": "Laptop Repair",
+        "text": "Screens, batteries, keyboards and more.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Fast Fixes",
+        "text": "We fix laptops fast.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Basaksehir",
+        "text": "Find us in Basaksehir, Istanbul.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Tell Us the Fault",
+        "text": "Tell us what's wrong and we'll take a look.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Laptop repair in Basaksehir",
+    "text": "Screens, batteries, keyboards and charging faults — LapCare fixes laptops fast.",
+    "note": "Based in Basaksehir, Istanbul.",
+    "cta": "GET IN TOUCH",
+    "badgeTop": "LAPTOP",
+    "badgeBig": "FIX",
+    "badgeBottom": "CARE",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "LapCare laptop repair in Basaksehir"
+  },
+  "blog": {
+    "title": "Laptop care tips and news",
+    "text": "Advice on looking after your laptop and updates from LapCare.",
+    "cta": "View all articles",
+    "read": "Read Article",
+    "readTime": "min read",
+    "empty": "No articles yet."
+  },
+  "finalCta": {
+    "title": "We're here to help",
+    "text": "Laptop slow, cracked or not charging? Call now to",
+    "textStrong": "book a repair in minutes.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "LapCare customer service"
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Book a laptop repair",
+    "intro": "Tell us what's wrong with your laptop. Use the form and we'll confirm the next step.",
+    "form": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "postcode": "District",
+      "service": "What's wrong with your laptop?",
+      "message": "Tell us a little more",
+      "submit": "Send request",
+      "note": "We only use these details to arrange your repair."
+    },
+    "details": [
+      {
+        "label": "Phone",
+        "value": "Use the contact form"
+      },
+      {
+        "label": "Email",
+        "value": "Use the contact form"
+      },
+      {
+        "label": "Office",
+        "value": "Basaksehir, Istanbul"
+      },
+      {
+        "label": "Hours",
+        "value": "Send a request"
+      }
+    ]
+  },
+  "about": {
+    "label": "ABOUT US",
+    "title": "Laptop repair in Basaksehir, Istanbul",
+    "intro": "LapCare fixes laptops fast — screens, batteries, keyboards, charging issues and more. Tell us what is wrong, we check the laptop, and we get it working again.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "A LapCare technician with a laptop",
+    "values": [
+      {
+        "title": "One team, every laptop part",
+        "text": "Screens, batteries, keyboards, ports, hinges and more, all handled by LapCare, so you are not sent to three different places for one laptop."
+      },
+      {
+        "title": "Checked before we start",
+        "text": "We look at the laptop first and tell you what is wrong. We agree the work with you before we begin."
+      },
+      {
+        "title": "Clean, careful, respectful",
+        "text": "Your laptop is handled carefully and returned clean. We work on machines used for school, work and everything in between."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "Screens",
+        "text": "Cracked, black or flickering screens repaired"
+      },
+      {
+        "value": "Batteries",
+        "text": "Batteries that will not hold charge replaced"
+      },
+      {
+        "value": "Keyboards",
+        "text": "Missing keys, stuck keys and broken keyboards"
+      },
+      {
+        "value": "And more",
+        "text": "Charging ports, hinges, overheating and other laptop faults"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "OUR SERVICES",
+      "title": "Laptop repairs we handle",
+      "intro": "Every repair is done by our own team. Pick a part to see what is covered and how we can help."
+    },
+    "blog": {
+      "label": "NEWS",
+      "title": "News and updates",
+      "intro": "Laptop care advice from the people who do the repairs."
+    },
+    "about": {
+      "label": "ABOUT US",
+      "title": "About LapCare",
+      "intro": "A laptop repair service in Basaksehir, Istanbul."
+    },
+    "contact": {
+      "label": "CONTACT",
+      "title": "Contact us",
+      "intro": "Call, email or send the form and we will get back to you."
+    },
+    "search": {
+      "label": "SEARCH",
+      "title": "Search",
+      "intro": "Find a repair, a guide or a page."
+    },
+    "locations": {
+      "label": "SERVICE AREAS",
+      "title": "Areas we serve",
+      "intro": "Local laptop repairs in Basaksehir, Istanbul."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Sign up to get the latest news, updates and special offers",
+    "emailPlaceholder": "Email address",
+    "subscribe": "Subscribe",
+    "address": "LapCare\nBasaksehir\nIstanbul",
+    "columns": [
+      {
+        "title": "Urgent Laptop Fixes",
+        "links": [
+          {
+            "label": "Charging Port and Power Problems",
+            "href": "/services/sarj-soketi-ve-guc-sorunlari/"
+          },
+          {
+            "label": "Disk and SSD Upgrade",
+            "href": "/services/disk-ve-ssd-yukseltme/"
+          },
+          {
+            "label": "Overheating and Fan Cleaning",
+            "href": "/services/asiri-isinma-ve-fan-temizligi/"
+          },
+          {
+            "label": "Liquid Damage Repair",
+            "href": "/services/sivi-temasi-onarimi/"
+          },
+          {
+            "label": "Keyboard and Touchpad",
+            "href": "/services/klavye-ve-touchpad/"
+          },
+          {
+            "label": "Data Recovery",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Battery and Charging",
+            "href": "/services/batarya-ve-sarj/"
+          },
+          {
+            "label": "Laptop Repair",
+            "href": "/services/laptop-tamiri/"
+          },
+          {
+            "label": "Screen Repair",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Hinge and Case Repair",
+            "href": "/services/mentese-ve-kasa-onarimi/"
+          },
+          {
+            "label": "All Repairs",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Our Services",
+        "links": [
+          {
+            "label": "Charging Port and Power Problems",
+            "href": "/services/sarj-soketi-ve-guc-sorunlari/"
+          },
+          {
+            "label": "Disk and SSD Upgrade",
+            "href": "/services/disk-ve-ssd-yukseltme/"
+          },
+          {
+            "label": "Overheating and Fan Cleaning",
+            "href": "/services/asiri-isinma-ve-fan-temizligi/"
+          },
+          {
+            "label": "Liquid Damage Repair",
+            "href": "/services/sivi-temasi-onarimi/"
+          },
+          {
+            "label": "Keyboard and Touchpad",
+            "href": "/services/klavye-ve-touchpad/"
+          },
+          {
+            "label": "Data Recovery",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Battery and Charging",
+            "href": "/services/batarya-ve-sarj/"
+          },
+          {
+            "label": "Laptop Repair",
+            "href": "/services/laptop-tamiri/"
+          },
+          {
+            "label": "Screen Repair",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Motherboard Repair",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Hinge and Case Repair",
+            "href": "/services/mentese-ve-kasa-onarimi/"
+          }
+        ]
+      },
+      {
+        "title": "Useful Links",
+        "links": [
+          {
+            "label": "Contact Us",
+            "href": "/contact/"
+          },
+          {
+            "label": "About Us",
+            "href": "/about/"
+          },
+          {
+            "label": "News and Updates",
+            "href": "/blog/"
+          },
+          {
+            "label": "Careers",
+            "href": "/about/"
+          },
+          {
+            "label": "Pricing",
+            "href": "/contact/"
+          },
+          {
+            "label": "Customer Services",
+            "href": "/contact/"
+          },
+          {
+            "label": "Office Laptop Repairs",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "All Rights Reserved.",
+    "company": "LapCare | Laptop repair in Basaksehir, Istanbul",
+    "network": "Part of"
+  },
+  "notFound": {
+    "title": "This page has gone missing",
+    "text": "The page you were looking for is not here. It may have moved, or the link may be out of date.",
+    "home": "Back to the home page"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Laptop problem?",
+      "text": "Call us and describe the fault. We will check the laptop and tell you what needs fixing so the problem does not get worse.",
+      "callLabel": "Call us about your laptop",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "A LapCare advisor taking a laptop repair call"
+    },
+    "repairs": {
+      "label": "CORE SERVICES",
+      "cta": "Speak to a technician"
+    },
+    "about": {
+      "title": "About us",
+      "text": "LapCare fixes laptops fast — screens, batteries, keyboards and more. Based in Basaksehir, Istanbul.",
+      "label": "USEFUL LINKS",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "A LapCare advisor at the contact desk"
+    },
+    "allTrades": {
+      "title": "Laptop repairs, under one roof",
+      "text": "Screens, batteries, keyboards and more. Pick the repair you need.",
+      "cta": "View all our services"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "intro": "Find a repair, a guide or a page.",
+    "placeholder": "Search repairs and articles",
+    "label": "Search the site",
+    "cta": "Search",
+    "empty": "Nothing matched that search. Try a part name, like “screen” or “battery”.",
+    "kindService": "Service",
+    "kindArticle": "Article"
+  },
+  "tagline": "Fast laptop repair in Basaksehir, Istanbul.",
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "allOurServices": "All our services",
+    "repairsIn": "Laptop repairs in {place}",
+    "inPlace": "in {place}",
+    "allOf": "All {service}",
+    "somethingElse": "Something else",
+    "prevReviews": "Previous reviews",
+    "nextReviews": "Next reviews",
+    "rating": "{rating} out of 5",
+    "serviceIn": "{service} in {place}"
+  }
+}

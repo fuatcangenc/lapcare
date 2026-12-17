@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "LapCare | Başakşehir İstanbul'da Laptop Tamiri",
+    "description": "Başakşehir İstanbul'da laptop tamiri: ekran, batarya, klavye ve daha fazlası. Hızlı onarım, tek çatı altında.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "Haftanın 7 günü",
+    "hours": "Haftanın 7 günü açık"
+  },
+  "nav": {
+    "emergency": "Acil Laptop Onarımı",
+    "repairs": "Onarımlar",
+    "renovations": "Bakım",
+    "landlords": "Ekran ve Batarya",
+    "commercial": "Klavye ve Diğer",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm İşlemler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Laptop tamirinde hızlı çözüm.",
+    "text": "Ekran, batarya, klavye ve daha fazlası için bize gelin"
+  },
+  "actions": {
+    "call": "Bizi arayın",
+    "booking": "Randevu iste",
+    "viewServices": "Tüm hizmetlerimizi görüntüleyin",
+    "readArticle": "Makaleyi Oku",
+    "viewAllArticles": "Tüm makaleleri görüntüle",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya geri dön",
+    "sendRequest": "İstek gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "LapCare.\nBaşakşehir için.",
+    "text": "Laptop tamiri: ekran, batarya, klavye ve daha fazlası.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Şu konuda yardım istiyorum",
+    "formValue": "laptop onarımı",
+    "formCta": "Randevu iste",
+    "features": [
+      {
+        "label": "Hızlı Onarım"
+      },
+      {
+        "label": "Haftanın 7 Günü"
+      },
+      {
+        "label": "Ekran, Batarya, Klavye"
+      },
+      {
+        "label": "Tek Çatı Altında"
+      }
+    ]
+  },
+  "services": {
+    "label": "İŞLERİMİZ",
+    "title": "Her laptop sorunu için yerel uzmanlar",
+    "intro": "Kırık ekrandan zayıf bataryaya kadar, laptopunuzun ihtiyaç duyduğu tüm onarımlar için tek ekip.",
+    "explore": "Keşfet",
+    "empty": "Aradığınız hizmeti göremiyor musunuz?",
+    "emptyCta": "Tüm hizmetlerimizi görüntüleyin",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Ne beklenebilir?",
+    "bookTitle": "Randevu alın",
+    "bookText": "Laptopunuzdaki sorunu bize anlatın; size en kısa sürede dönüş yapalım."
+  },
+  "emergency": {
+    "title": "Laptopunuz mu bozuldu? Buradayız\nHaftanın 7 günü",
+    "text": "Ekran, batarya veya klavye sorunlarınız için hemen arayın",
+    "textStrong": "dakikalar içinde randevu alın.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "LapCare laptop tamir aracı"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşterilerimizin söyledikleri...",
+    "intro": "LapCare hakkında henüz yorum yok.",
+    "introStrong": "İlk deneyiminizi",
+    "introAfter": "paylaşın.",
+    "items": []
+  },
+  "stats": {
+    "title": "Rakamlarımız kendi adına konuşuyor...",
+    "items": [
+      {
+        "value": "7 Gün",
+        "text": "Haftanın 7 günü randevu için ulaşabilirsiniz.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "4 Adım",
+        "text": "Laptop onarımı: teşhis, onarım, test ve teslim.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "1 Ekip",
+        "text": "Ekran, batarya, klavye ve diğer onarımlar tek çatı altında.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Ekran",
+        "note": "Onarım\nDeğişim"
+      },
+      {
+        "name": "Batarya",
+        "note": "Onarım"
+      },
+      {
+        "name": "Klavye",
+        "note": "Değişim"
+      },
+      {
+        "name": "Şarj",
+        "note": "Kontrol"
+      },
+      {
+        "name": "Yazılım",
+        "note": "Kurulum"
+      },
+      {
+        "name": "Diğer",
+        "note": "Bize sorun"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Başakşehir\nİstanbul",
+    "title": "Hizmet verdiğimiz bölge",
+    "text": "Başlamaya hazır mısınız? Başakşehir'deki atölyemize gelin veya",
+    "linkLabel": "konumları görüntüle",
+    "linkHref": "/locations/",
+    "placeholder": "Posta kodunuzu girin",
+    "cta": "Ara",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "LapCare laptop tamir aracı ve Başakşehir silueti",
+    "badge": "Hizmet alanı",
+    "intro": "Başakşehir ve çevresinde laptop tamiri için bize ulaşın. Ekran, batarya, klavye ve daha fazlası için adresinizi seçin.",
+    "areas": "Hizmet alanları",
+    "servicesIn": "{place}'de sunduğumuz hizmetler",
+    "whereWeOffer": "{service}'yi nerede sunuyoruz?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifleri ve yerel ayrıntılar",
+    "all": "Tüm alanları görüntüle",
+    "postcode": "Posta kodunuzu girin",
+    "search": "Ara",
+    "bandTitle": "Başakşehir'de laptop tamiri"
+  },
+  "why": {
+    "eyebrow": "NEDEN LAPCARE?",
+    "title": "Bize ihtiyacınız olduğunda yanınızdayız",
+    "items": [
+      {
+        "title": "Haftanın 7 Günü",
+        "text": "Haftanın her günü bize ulaşabilirsiniz.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Hızlı Teşhis",
+        "text": "Laptopunuzdaki sorunu anlatın, size hızlıca dönüş yapalım.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Ekran, Batarya, Klavye",
+        "text": "Laptop onarımında ihtiyacınız olan parçalar için bize gelin.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Kolay Randevu",
+        "text": "Programınıza uygun bir zaman için bize ulaşın.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Laptop onarımı için bize ulaşın",
+    "text": "Ekran, batarya veya klavye sorununuz için bize ulaşın. Laptopunuzu kontrol edelim.",
+    "note": "Ayrıntılar için bize danışın.",
+    "cta": "BİLGİ ALIN",
+    "badgeTop": "HIZLI",
+    "badgeBig": "7/7",
+    "badgeBottom": "AÇIK",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "LapCare atölyesinde bir laptop"
+  },
+  "blog": {
+    "title": "Laptop bakımı hakkında ipuçları",
+    "text": "Laptopunuzun ömrünü uzatmak için yararlı bakım ipuçlarımızı okuyun ve LapCare ile güncel kalın.",
+    "cta": "Tüm makaleleri görüntüle",
+    "read": "Makaleyi Oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz makale yok."
+  },
+  "finalCta": {
+    "title": "Haftanın 7 günü yardım için buradayız",
+    "text": "Laptopunuzdaki sorunu bize anlatın. Şimdi arayın",
+    "textStrong": "dakikalar içinde randevu alın.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "LapCare müşteri hizmetleri temsilcisi aramayı yanıtlıyor"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Laptop tamiri için randevu alın",
+    "intro": "Laptopunuzdaki sorunu bize anlatın. Telefonla ulaşın, size en kısa sürede dönüş yapalım.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "Posta kodu",
+      "service": "Hangi konuda yardıma ihtiyacınız var?",
+      "message": "Bize biraz daha fazlasını anlat",
+      "submit": "İstek gönder",
+      "note": "Bu ayrıntıları yalnızca randevunuzu düzenlemek için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "Randevu için arayın"
+      },
+      {
+        "label": "E-posta",
+        "value": "Formu doldurun"
+      },
+      {
+        "label": "Ofis",
+        "value": "Başakşehir, İstanbul"
+      },
+      {
+        "label": "Saatler",
+        "value": "Haftanın 7 günü"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Başakşehir'de hızlı laptop tamiri",
+    "intro": "Laptopunuzu getirin, arızayı birlikte konuşalım. Ekran, batarya, klavye ve diğer sorunları onarıp cihazı temiz teslim ediyoruz. Sözümüz basit: ne dersek onu yaparız, işi düzgün bitiririz.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "LapCare teknisyeni laptop tamir ediyor",
+    "values": [
+      {
+        "title": "Tüm arızalar tek adreste",
+        "text": "Ekran, batarya, klavye, anakart, fan ve şarj soketi tamiri tek yerde; başka yere gitmenize gerek kalmaz."
+      },
+      {
+        "title": "Onay sizde",
+        "text": "İşe başlamadan önce ne yapılacağını ve ne tutacağını söyleriz. Onay vermeden hiçbir işlem başlamaz."
+      },
+      {
+        "title": "Temiz teslim",
+        "text": "Cihazınızı tozundan arındırıp öyle geri veriyoruz. Masanızda leke, klavyede toz bırakmayız."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "7",
+        "text": "Haftanın her günü"
+      },
+      {
+        "value": "4",
+        "text": "Adımda tamir"
+      },
+      {
+        "value": "1",
+        "text": "Cihaz için tek adres"
+      },
+      {
+        "value": "2",
+        "text": "Yönlü teslim: getir, al"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "Tüm tamir işleri tek çatı altında",
+      "intro": "Her tamir kendi teknisyenlerimizce yapılır. Ekran, batarya, klavye, anakart, fan ve şarj soketi arızalarını seçin; neyin yapılacağını ve ne kadar süreceğini görün."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve güncellemeler",
+      "intro": "Laptop bakımı ve arıza önleme ipuçları."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "LapCare Hakkında",
+      "intro": "Başakşehir, İstanbul'da hızlı laptop tamiri."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, yazın ya da formu gönderin; en kısa sürede size dönelim."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Bir hizmet, bir makale ya da bir sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "Başakşehir merkezli, yakın çevreye teslim."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "En son haber ve güncellemeleri almak için kaydolun",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "LapCare\nBaşakşehir\nİstanbul",
+    "columns": [
+      {
+        "title": "Sık Arızalar",
+        "links": [
+          {
+            "label": "Şarj Soketi ve Güç Sorunları",
+            "href": "/services/sarj-soketi-ve-guc-sorunlari/"
+          },
+          {
+            "label": "Disk ve SSD Yükseltme",
+            "href": "/services/disk-ve-ssd-yukseltme/"
+          },
+          {
+            "label": "Aşırı Isınma ve Fan Temizliği",
+            "href": "/services/asiri-isinma-ve-fan-temizligi/"
+          },
+          {
+            "label": "Sıvı Teması Onarımı",
+            "href": "/services/sivi-temasi-onarimi/"
+          },
+          {
+            "label": "Klavye ve Touchpad",
+            "href": "/services/klavye-ve-touchpad/"
+          },
+          {
+            "label": "Veri Kurtarma",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Batarya ve Şarj",
+            "href": "/services/batarya-ve-sarj/"
+          },
+          {
+            "label": "Laptop Tamiri",
+            "href": "/services/laptop-tamiri/"
+          },
+          {
+            "label": "Ekran Onarımı",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Anakart Onarımı",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Menteşe ve Kasa Onarımı",
+            "href": "/services/mentese-ve-kasa-onarimi/"
+          },
+          {
+            "label": "Tüm servisler",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Şarj Soketi ve Güç Sorunları",
+            "href": "/services/sarj-soketi-ve-guc-sorunlari/"
+          },
+          {
+            "label": "Disk ve SSD Yükseltme",
+            "href": "/services/disk-ve-ssd-yukseltme/"
+          },
+          {
+            "label": "Aşırı Isınma ve Fan Temizliği",
+            "href": "/services/asiri-isinma-ve-fan-temizligi/"
+          },
+          {
+            "label": "Sıvı Teması Onarımı",
+            "href": "/services/sivi-temasi-onarimi/"
+          },
+          {
+            "label": "Klavye ve Touchpad",
+            "href": "/services/klavye-ve-touchpad/"
+          },
+          {
+            "label": "Veri Kurtarma",
+            "href": "/services/veri-kurtarma/"
+          },
+          {
+            "label": "Batarya ve Şarj",
+            "href": "/services/batarya-ve-sarj/"
+          },
+          {
+            "label": "Laptop Tamiri",
+            "href": "/services/laptop-tamiri/"
+          },
+          {
+            "label": "Ekran Onarımı",
+            "href": "/services/ekran-onarimi/"
+          },
+          {
+            "label": "Anakart Onarımı",
+            "href": "/services/anakart-onarimi/"
+          },
+          {
+            "label": "Menteşe ve Kasa Onarımı",
+            "href": "/services/mentese-ve-kasa-onarimi/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize Ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler ve Güncellemeler",
+            "href": "/blog/"
+          },
+          {
+            "label": "Kariyer",
+            "href": "/about/"
+          },
+          {
+            "label": "Fiyat Bilgisi",
+            "href": "/contact/"
+          },
+          {
+            "label": "Müşteri Hizmetleri",
+            "href": "/contact/"
+          },
+          {
+            "label": "Kurumsal Tamir",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "LapCare | Laptop tamiri | Başakşehir, İstanbul",
+    "network": "Bir kısmı"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "text": "Aradığınız sayfa burada değil. Taşınmış ya da bağlantı eskimiş olabilir.",
+    "home": "Ana sayfaya dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Laptopunuz mu bozuldu?",
+      "text": "Daha fazla hasarı önlemek için hemen arayın. Cihazı getirin; arızayı bulup çözümü anlatalım.",
+      "callLabel": "Hemen bizi arayın",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "LapCare danışmanı çağrı yanıtlıyor"
+    },
+    "repairs": {
+      "label": "TEMEL HİZMETLER",
+      "cta": "Bir teknisyenle konuş"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "Başakşehir'de laptopların ekran, batarya, klavye ve diğer arızalarını hızlıca onarıyoruz. İşçiliğimize güvenebilirsiniz.",
+      "label": "FAYDALI BAĞLANTILAR",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "LapCare danışmanı"
+    },
+    "allTrades": {
+      "title": "Tüm tamir işleri tek çatı altında",
+      "text": "Tek cihaz, tek adres. Ekrandan bataryaya her arıza.",
+      "cta": "Tüm hizmetlerimizi görüntüleyin"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Bir hizmet, bir makale ya da bir sayfa bulun.",
+    "placeholder": "Hizmet ve makalelerde ara",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Sonuç yok. \"Ekran\" ya da \"batarya\" gibi bir terim deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Makale"
+  },
+  "tagline": "Başakşehir'in hızlı laptop tamir ekibi.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde laptop tamiri",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}
